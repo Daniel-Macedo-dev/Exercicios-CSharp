@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuscaPalavra", "BuscaPalavra\BuscaPalavra.csproj", "{780FE8EC-C4A8-4C55-9C4A-5DDE58A48047}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{780FE8EC-C4A8-4C55-9C4A-5DDE58A48047}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{780FE8EC-C4A8-4C55-9C4A-5DDE58A48047}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{780FE8EC-C4A8-4C55-9C4A-5DDE58A48047}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{780FE8EC-C4A8-4C55-9C4A-5DDE58A48047}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6FE02C21-8973-4079-978E-C7623B4E8316}
+	EndGlobalSection
+EndGlobal
